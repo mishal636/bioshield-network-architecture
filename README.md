@@ -7,7 +7,6 @@
 [![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white)](#)
 [![Network Security](https://img.shields.io/badge/Network_Security-10b981?style=for-the-badge&logo=shield&logoColor=white)](#)
 [![Blue Team](https://img.shields.io/badge/Blue_Team-2563EB?style=for-the-badge&logo=shield&logoColor=white)](#)
-[![HIPAA Compliance](https://img.shields.io/badge/Compliance-HIPAA-8A2BE2?style=for-the-badge)](#)
 [![IPsec VPN](https://img.shields.io/badge/IPsec-Site--to--Site-F7DF1E?style=for-the-badge)](#)
 
 *An enterprise-grade, 10-week Blue Team architecture lab demonstrating zero-trust segmentation, cryptographic tunneling, and perimeter defense for the healthcare sector.*
@@ -16,7 +15,7 @@
 
 <br>
 
-> **Project Overview:** BioShield is a simulated healthcare IT provider managing mission-critical Electronic Health Records (EHR), secure telemedicine platforms, and automated disaster recovery services. This repository contains the complete network architecture designed in Cisco Packet Tracer, engineered to meet strict data isolation and compliance requirements.
+> **Project Overview:** BioShield is a simulated healthcare IT provider managing mission-critical Electronic Health Records (EHR), secure telemedicine platforms, and automated disaster recovery services. This was a team project, and I built the whole network. This repository contains the complete architecture designed in Cisco Packet Tracer, engineered to meet strict data isolation and compliance requirements.
 
 ---
 
@@ -28,7 +27,7 @@ This infrastructure was built iteratively over a 10-week project sprint, mirrori
 * **Weeks 4–5 (Segmentation):** Implementation of Layer 2 VLANs, 802.1Q trunking, and Inter-VLAN routing (Router-on-a-Stick).
 * **Week 7 (Infrastructure Expansion):** Scaling the topology to accommodate new departments and integrating the DMZ server farm.
 * **Week 8 (Perimeter Defense):** Deployment of the Zone-Based Policy Firewall (ZPF) and edge routing.
-* **Week 10 (Secure Connectivity):** Finalizing the IPsec Site-to-Site VPN to the remote branch and deploying the WPA2-Enterprise wireless infrastructure.
+* **Week 10 (Secure Connectivity):** Finalizing the IPsec Site-to-Site VPN to the remote branch and deploying the WPA2-PSK (AES) wireless infrastructure.
 
 ---
 
@@ -89,7 +88,6 @@ The DMZ (VLAN 60) houses the critical application servers, resolving internally 
 
 * **[ProjectCSCI368_final.pkz.zip](ProjectCSCI368_final.pkz.zip)**: The compressed archive containing the complete, runnable Cisco Packet Tracer topology file (`.pkt`). *(Requires Packet Tracer 8.x+)*
 * **[Network Security - Bioshield.pdf](https://github.com/user-attachments/files/27808765/Network.Security.-.Bioshield.pdf)**: The finalized executive presentation detailing the architecture, configurations, and verification results.
-* **[CSCI368 Week 10 Bioshield.docx](https://github.com/user-attachments/files/27808777/CSCI368.Week.10.Bioshield.docx)**: The comprehensive 10-week engineering log, budget justifications, risk assessments, and technical report.
 
 ---
 *Disclaimer: This topology and architecture represent a simulated environment created for academic security research, threat modeling, and portfolio demonstration purposes.*
